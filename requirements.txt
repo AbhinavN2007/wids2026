@@ -3,3 +3,5 @@ sentence-transformers>=3.0.0
 faiss-cpu>=1.8.0
 numpy>=1.26.0
 pandas>=2.2.0
+matplotlib>=3.8.0
+pillow>=10.0.0

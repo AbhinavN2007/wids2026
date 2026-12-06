@@ -2,6 +2,10 @@
 
 # Visual RAG & Multimodal Document Intelligence Engine
 
+Most Retrieval-Augmented Generation (RAG) systems read documents like a flatbed scanner—extracting streams of plain text, chopping them into fixed-size chunks, and discarding the visual layout. On real-world PDFs such as research papers, financial filings, and engineering manuals, that flattening destroys the charts, multi-column tables, mathematical equations, and architecture diagrams where the most important facts actually live.
+
+Over six weeks, you will build this system from the ground up in pure Python—starting with a classic Text-RAG baseline that you intentionally stress-test and break, then replacing brittle OCR with patch-level Visual Document Retrieval (ColPali / ColQwen), Vision-Language Model (VLM) bounding-box grounding, an anti-hallucination claim-verification engine with strict abstention, quantitative benchmarking, and an interactive web app.
+
 ## 6-Week Roadmap
 
 > **Note:** This repository starts with **Week 1** unlocked. Modules for **Weeks 2–6** unlock progressively each week as we move through the guided project.
