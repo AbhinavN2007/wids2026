@@ -1,0 +1,13 @@
+# Week 2 dependencies (GPU recommended: Google Colab T4, 15 GB VRAM)
+# Note: Google Colab already ships CUDA-matched torch & torchvision preinstalled.
+# Week 1 CPU users should continue using requirements.txt.
+pymupdf>=1.24.0
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.49.0
+accelerate>=0.34.0
+qwen-vl-utils>=0.0.8
+pillow>=10.0.0
+matplotlib>=3.8.0
+numpy>=1.26.0
+pandas>=2.2.0
